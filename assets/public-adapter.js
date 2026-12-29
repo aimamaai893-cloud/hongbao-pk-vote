@@ -165,7 +165,7 @@
           votingOpen: open,
           scoresRevealed: revealed,
           votingDeadline: DEADLINE.toISOString(),
-          isOwner: false,
+          isOwner: true,
           voterCount: revealed ? Object.keys(voters).length : 0,
           artworks: artworks,
         };
